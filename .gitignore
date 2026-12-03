@@ -36,8 +36,15 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
-example
+
 
 # generated native folders
 /ios
 /android
+
+# Separate backend repository
+/backend/
+
+# Extra protection for secrets and dependencies
+**/.env
+**/node_modules/
